@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <title>Wanderlust - Explore 15 Destinations</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: whitesmoke;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      height: 100vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    header h1 {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      font-size: 1.4rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      padding: 0.8rem 2rem;
+      background-color: #ff6b6b;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #ff4b4b;
+    }
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2.5rem;
+      color: #444;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 1rem;
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      margin: 0 1rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.5rem;
+      }
+
+      header p {
+        font-size: 1.1rem;
+      }
+    }
+    .x{
+      overflow: hidden;
+      white-space: nowrap;
+      animation: typewriter 5s steps(40) 1s 20 normal; 
+      
+    }
+    @keyframes typewriter{
+      from{
+        width: 0;
+      }
+      to{
+        width: 24em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1 class="x">Wanderlust Adventures</h1>
+    <p>Discover 15 Breathtaking Destinations Around the World</p>
+    <a href="#destinations" class="btn">Start Exploring</a>
+  </header>
+
+  <!-- Destinations Section -->
+  <section id="destinations">
+    <h2>Top 15 Travel Destinations</h2>
+    <div class="grid">
+
+      <!-- 1 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=800&q=80" alt="Paris" />
+        <h3 class="">Paris, France</h3>
+        <p>The City of Light offers romantic strolls, fine cuisine, and iconic landmarks like the Eiffel Tower.</p>
+        <a href="paris.html"></a>
+      </div>
+
+      <!-- 2 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?auto=format&fit=crop&w=800&q=80" alt="Bali" />
+        <h3>Bali, Indonesia</h3>
+        <p>Immerse yourself in serene beaches, temples, and tropical landscapes in this island paradise.</p>
+      </div>
+
+      <!-- 3 -->
+      <div class="card">
+        <img src="https://cdn.wallpapersafari.com/15/8/j5yZgm.jpg" alt="New York" />
+        <h3>New York City, USA</h3>
+        <p>Experience the energy of the Big Apple — from Times Square to Central Park and Broadway.</p>
+      </div>
+
+      <!-- 4 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8dG9reW98ZW58MHx8MHx8fDA%3D" alt="Tokyo">
+        <h3>Tokyo, Japan</h3>
+        <p>Where ancient traditions meet cutting-edge technology, Tokyo is vibrant, fast-paced, and fascinating.</p>
+      </div>
+
+      <!-- 5 -->
+      <div class="card">
+        <img src="https://i.ytimg.com/vi/UDlBySgEJ38/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDflWUgAzhNZe6z38Auw9vzgo8ZwA" alt="Rome">
+        <h3>Rome, Italy</h3>
+        <p>Step into history and explore the Colosseum, Roman Forum, and the artistic treasures of Vatican City.</p>
+        </div>
+
+      <!-- 6 -->
+      <div class="card">
+        <img src="https://plus.unsplash.com/premium_photo-1661964149725-fbf14eabd38c?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c2FudG9yaW5pfGVufDB8fDB8fHww" alt="Santorini">
+        <h3>Santorini, Greece</h3>
+        <p>Famous for its white-washed buildings, blue domes, and sunsets over the Aegean Sea.</p>
+      </div>
+
+      <!-- 7 -->
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Cairo_From_Tower_%28cropped%29.jpg/330px-Cairo_From_Tower_%28cropped%29.jpg" alt="Cairo">
+        <h3>Cairo, Egypt</h3>
+        <p>Marvel at the ancient Pyramids of Giza, the Sphinx, and the rich history along the Nile River.</p>
+      </div>
+
+      <!-- 8 -->
+      <div class="card">
+        <img src="https://plus.unsplash.com/premium_photo-1733317416241-d92ba6af4e51?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE1fHx8ZW58MHx8fHx8" alt="Dubai">
+        <h3>Dubai, UAE</h3>
+        <p>Home to ultra-modern skyscrapers, luxury shopping, desert safaris, and the tallest building in the world.</p>
+      </div>
+
+      <!-- 9 -->
+      <div class="card">
+        <img src="https://media.istockphoto.com/id/646880230/photo/sydney.jpg?s=612x612&w=0&k=20&c=UMKNIK15LJbRc6RLGYeI4E7sDE5JUptSaC4C8jJHcxE=" alt="Sydney">
+        <h3>Sydney, Australia</h3>
+        <p>Explore the iconic Opera House, beautiful beaches, and a vibrant arts and food scene.</p>
+      </div>
+
+      <!-- 10 -->
+      <div class="card">
+        <img src="https://content.r9cdn.net/rimg/simg/2048/45618.jpg?width=1366&height=768&xhint=1020&yhint=831&crop=true" alt="Machu Picchu">
+        <h3>Machu Picchu, Peru</h3>
+        <p>A mystical Incan citadel set high in the Andes Mountains, surrounded by lush cloud forests.</p>
+      </div>
+
+      <!-- 11 -->
+      <div class="card">
+        <img src="https://ca-times.brightspotcdn.com/dims4/default/c84fc13/2147483647/strip/true/crop/4624x3082+2311+0/resize/2000x1333!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F6d%2F92%2F60c78c0040b28ac324bd8c9592ef%2Fadobestock-320585126-mainimage.jpeg" alt="Venice">
+        <h3>Venice, Italy</h3>
+        <p>Discover the magic of canals, gondolas, and charming architecture in this floating city.</p>
+      </div>
+
+      <!-- 12 -->
+      <div class="card">
+        <img src="https://i.ytimg.com/vi/NYaqqv4FIgA/maxresdefault.jpg" alt="Cape Town">
+        <h3>Cape Town, South Africa</h3>
+        <p>Nestled between mountains and sea, it offers breathtaking views and rich cultural experiences.</p>
+      </div>
+
+      <!-- 13 -->
+      <div class="card">
+        <img src="https://www.holidify.com/images/bgImages/BANGKOK%20.jpg" alt="Bangkok">
+        <h3>Bangkok, Thailand</h3>
+        <p>Explore golden temples, bustling street markets, and vibrant nightlife in this dynamic capital.</p>
+      </div>
+
+      <!-- 14 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1606130503037-6a8ef67c9d2d?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmV5a2phdmlrJTJDJTIwaWNlbGFuZHxlbnwwfHwwfHx8MA%3D%3D" alt="Reykjavik">
+        <h3>Reykjavik, Iceland</h3>
+        <p>Gateway to geysers, glaciers, and the Northern Lights, it's perfect for adventurous travelers.</p>
+      </div>
+      <!-- 15 -->
+
+      <div class="card">
+        <img src="https://images.locationscout.net/2022/10/kyoto-japan-japan-ajp5.webp?h=1400&q=80" alt="Kyoto">
+        <h3>Kyoto, Japan</h3>
+        <p>Home to stunning temples, traditional tea houses, and cherry blossoms in spring.</p>
+      </div>
+
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Wanderlust Adventures. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

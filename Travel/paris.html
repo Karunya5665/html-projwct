@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>France & Paris Historical Places</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      color: #333;
+      margin-bottom: 30px;
+      font-size: 2.5em;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 2000px;
+      width: 100%;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.1);
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h2 {
+      font-size: 1.5em;
+      color: #444;
+      margin-bottom: 10px;
+    }
+
+    .card-content p {
+      font-size: 1em;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Explore Historical France & Paris</h1>
+
+    <h5>History:</h5>
+    <p>What is now France made up the bulk of the region known to the Romans as Gaul. Greek writers noted the presence of three main ethno-linguistic groups in the area: the Gauls, Aquitani and Belgae. Over the first millennium BC the Greeks, Romans and Carthaginians established colonies on the Mediterranean coast and offshore islands. The Roman Republic annexed southern Gaul in the late 2nd century BC, and legions under Julius Caesar conquered the rest of Gaul in the Gallic Wars of 58–51 BC. A Gallo-Roman culture emerged and Gaul was increasingly integrated into the Roman Empire. In the later stages of the empire, Gaul was subject to barbarian raids and migration. The Frankish king Clovis I united most of Gaul in the late 5th century. Frankish power reached its fullest extent under Charlemagne. The medieval Kingdom of France emerged from the western part of Charlemagne's Carolingian Empire, known as West Francia, and achieved increasing prominence under the rule of the House of Capet, founded in 987.
+
+A succession crisis in 1328 led to the Hundred Years' War between the House of Valois and the House of Plantagenet. The war began in 1337 following Philip VI's attempt to seize the Duchy of Aquitaine from its hereditary holder, Edward III of England, the Plantagenet claimant to the French throne. A notable figure of the war was Joan of Arc, a French peasant girl who led forces against the English, establishing herself as a national heroine. The war ended with a Valois victory in 1453, strengthening French nationalism and increasing the power and reach of the French monarchy. During the Ancien Régime over the next centuries, France transformed into a centralized absolute monarchy through the Renaissance and Reformation. At the height of the French Wars of Religion, France became embroiled in another succession crisis, as the last Valois king, Henry III, fought against factions the House of Bourbon and House of Guise. Henry, the Bourbon King of Navarre, won and established the Bourbon dynasty. A burgeoning worldwide colonial empire was established in the 16th century.
+
+In the late 18th century the monarchy and associated institutions were overthrown in the French Revolution. The Revolutionary Tribunal executed political opponents by guillotine, instituting the Reign of Terror (1793–94). The country was governed as a Republic, until Napoleon's French Empire was declared in 1804. Following his defeat in the Napoleonic Wars, France went through regime changes, being ruled as a monarchy, then Second Republic, then Second Empire, until a more lasting French Third Republic was established in 1870.</p><br><br>
+
+   <div class="card-container">
+    <div class="card">
+      <img src="https://www.travelandleisure.com/thmb/SPUPzO88ZXq6P4Sm4mC5Xuinoik=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/eiffel-tower-paris-france-EIFFEL0217-6ccc3553e98946f18c893018d5b42bde.jpg" alt="Eiffel Tower">
+      <div class="card-content">
+        <h2>Eiffel Tower</h2>
+        <p>Built in 1889 for the World's Fair, the Eiffel Tower is one of the most recognizable structures in the world and a symbol of Paris.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/2363/france-landmark-lights-night.jpg?cs=srgb&dl=pexels-pixabay-2363.jpg&fm=jpg" alt="Louvre Museum">
+      <div class="card-content">
+        <h2>Louvre Museum</h2>
+        <p>The world's largest art museum, home to the Mona Lisa and thousands of historical artifacts from around the globe.</p>
+      </div>
+    </div>
+
+
+    <div class="card">
+      <img src="https://i0.wp.com/secretsofparis.com/wp-content/uploads/2020/07/V02_GATE-e1595518756327.jpg?fit=1200%2C491&ssl=1" alt="Palace of Versailles">
+      <div class="card-content">
+        <h2>Palace of Versailles</h2>
+        <p>This opulent palace was the royal residence of France for over 100 years and represents the absolute monarchy of the Ancien Régime.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://myprivateparis.com/wp-content/uploads/2019/11/pexels-constanze-marie-6664684-scaled-1.jpg" alt="Sacré-Cœur">
+      <div class="card-content">
+        <h2>Sacré-Cœur</h2>
+        <p>Located on Montmartre hill, this white basilica offers panoramic views of Paris and is a spiritual symbol of hope and peace.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuolN4bwIRc7UIFcgG9Tq9k0-ljxYy5f0OFQ&s" alt="Arc de Triomphe">
+      <div class="card-content">
+        <h2>Arc de Triomphe</h2>
+        <p>Commissioned by Napoleon in 1806, this monument honors those who fought and died for France in the French Revolutionary and Napoleonic Wars.</p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

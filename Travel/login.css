@@ -1,0 +1,57 @@
+body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .login-box {
+      width: 350px;
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: black;
+    }
+    
+    .login-box input[type="text"],
+    .login-box input[type="password"] 
+    {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0 20px;
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      border-radius: 5px;
+      color: black;
+    }
+
+    .login-box input[type="submit"] 
+    {
+      width: 100%;
+      padding: 10px;
+      background: #00b4db;
+      border: none;
+      border-radius: 5px;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .login-box input[type="submit"]:hover {
+      background: #0083b0;
+    }
+    .elements p{
+      center
+    }
+    .element p a{
+      text-align: center;
+    }
